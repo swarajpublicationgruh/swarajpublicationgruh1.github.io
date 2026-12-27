@@ -1,0 +1,1 @@
+{"name":"swaraj-web","private":true,"scripts":{"build":"node build.js"},"dependencies":{"esbuild":"^0.28.2","firebase":"^13.5.1"}}
